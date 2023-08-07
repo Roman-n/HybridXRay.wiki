@@ -83,79 +83,79 @@ ___
 - Optimize surfaces.
 - Export animations without compression.
 - Cut out skls optimization and animation key optimization.
-- Ability to export animations with broken boneparts.
+- Ability to export animations with broken bone parts.
 
 ___
 ### List of changes [xraySdkEditors(tsmp)]:
-- Переделаны иконки редакторов.
-- Исправлен краш при рендере связи вейпоинтов в одной точке.
-- Исправлено неправильное поведение окна подтверждения.
-- Починено отображение выделения рамкой партиклов.
-- Расширен лимит команды в рпоинте до 31.
-- Не падаем при ошибках в анимациях.
-- Починен множественный выбор файлов в диалогах.
-- Исправлено несохранение настроек расположения окон когда путь до сдк содержит кириллицу и некоторые символы.
-- Увеличен FRUSTUM_SAFE в 4 раза(Вылетало на гигантских локациях с кучей порталов при их выделелении прямоугольником).
-- Исправлены неправильные координаты на экране при качестве рендера не 100% (#1).
-- Исправлен краш при изменении текстовых свойств нескольких объектов с разными значениями.
-- Исправлена установка значения -1 вместо любого вводимого, для числовых свойств с максимальным значением u32(-1).
-- ChooseForm при открытии выделяет выбранные ранее элементы.
-- Поправлен запуск с рабочим каталогом, отличающимся от корня сдк на ресурсах чистого sdk 0.7. Часть путей в fs.ltx стандартного sdk 0.7 имеет вместо root add, и не имеет add. Предусматриваем такой вариант.
-- Исправлен краш при закрытии Level Editor.
-- Исправлен краш при нажатии apply и ok в текстовых свойствах.
-- Закрываем редактор текстового свойства по нажатию "ок" если сохраненное значение совпадает с введенным.
-- Исправлено не закрывающееся окно Minimap editor.
-- Восстановлена настройка Respawn time.
-- Починена работа с буфером обмена. Также переделана иначе правка сохранения настроек расположения окон.
-- Обновление списка объектов вынесено в отдельный поток.
+- Redesigned editor icons.
+- Fixed a crash when rendering waypoint links at the same point.
+- Fixed incorrect behavior of the confirmation window.
+- Fixed display of selection by particle frame.
+- Extended team limit in rpoint to 31.
+- We don't crash on animation errors.
+- Fixed multiple file selection in dialogs.
+- Fixed non-saving of window layout settings when the path to SDK contains Cyrillic and some symbols.
+- Increased FRUSTUM_SAFE by 4 times (Crashed on giant locations with a bunch of portals when they were selected with a rectangle).
+- Fixed wrong coordinates on screen when render quality is not 100%.
+- Fixed crash when changing text properties of several objects with different values.
+- Fixed setting value -1 instead of any input, for numeric properties with a maximum value of u32(-1).
+- ChooseForm highlights the previously selected items when opened.
+- Fixed launch with a working directory different from the sdk root on pure sdk 0.7 resources. Part of the paths in fs. ltx of the standard sdk 0.7 has add instead of root, and does not have add. We are considering such an option.
+- Fixed crash when closing Level Editor.
+- Fixed crash when pressing apply and ok in text properties.
+- Close the text property editor by clicking "OK" if the saved value matches the entered one.
+- Fixed non-closing Minimap editor window.
+- Respawn time setting restored.
+- Fixed work with the clipboard. Also, the editing of saving window layout settings has been redesigned differently.
+- Updating the list of objects is moved to a separate thread.
 + [Library Editor]:
-    - Реализована основа Library Editor на imgui.
-    - Исправлено отображение случайного количества полигонов при отсутствии превью.
+    - Implemented base Library Editor on ImGui.
+    - Fixed display of a random number of polygons in the absence of a preview.
     - Реализовано превью в Library editor.
-    - Library editor: создание превью-картинки.
-    - Library editor: создание lod текстур.
-- Исправлен вылет от неправильного типа звука.
-- Добавлено выставление флага сохраненной сцены.
-- Исправлен спавн рпоинта и env mod.
-- Исправлена ошибка с неправильным сохранением количества объектов.
-- Исправлен вылет на верификации при отсутствии шейдера.
-- Добавлено сообщение при экспорте сетки большего размера, чем может обработать стандартный компилятор и игра.
+    - Library editor: creating a preview image.
+    - Library editor: creating lod textures.
+- Fixed a crash from the wrong sound type.
+- Added flag setting for saved scene.
+- Fixed rpoint spawn and env mod.
+- Fixed a bug with incorrect saving of the number of objects.
+- Fixed a crash on verification when there is no shader.
+- Added a message when exporting a grid larger than the standard compiler and game can handle.
 
 ___
-### Список изменений [Graff46]:
+### List of changes [Graff46]:
 - Fixed path when compiling DO
-- Поправил добавление расширения файла (dds) текстуры травы локации простым добавлением строки. Функция `EFS_Utils::ChangeFileExt(LPCSTR src, LPCSTR ext)` работает с ошибками.
-- Исправлен не корректный поиск пути к файлу если в названии папок присутствуют точки.
+- Fixed adding the file extension (dds) of the grass texture of the location by simply adding a line. The `EFS_Utils::ChangeFileExt(LPCSTR src, LPCSTR ext)` function is buggy.
+- Fixed incorrect search for the path to the file if there are dots in the folder names.
 
 ___
-### Список изменений [X-RAY - SDK(OMP fix v1)]:
-- Исправлено создание порталов на х64.
-- Исправлена возможность поворачивать объекты.
-- Исправлены лютые лаги при взаимодействии с объектом, после изменения чего либо в Properties.
-- Исправлена возможность создания $rpoint.
-- Расширено количество Team у $rpoint'a до 32 (для МП проектов).
-- Исправлены галочки GameType.
-- Исправлен вылет при попытке задать имя Waypoint'у.
-- Исправлена ситуации когда объекту не назначается имя (после сохранения\загрузки происходил вылет _name).
-- Добавлены недостающие параметры в Properties к Sound source.
-- Добавлена возможность загрузить лог xrAI после verify (облегчен поиск некоректных нодов).
-- В Object List добавлена кнопка Focus on Selected - для фокусировки камеры на выделенный объект в списке.
-- В контекстное меню (по ПКМ) добавлена кнопка Duplicate - дублирует выделенный объект.
-- Добавлен фикс битых thm (взято из https://github.com/OGSR/OGSR-Engine).
-- Увеличен максимальный размер LOD текстуры до 8192х8192.
-- Увеличен максимальный размер Detail текстуры до 8192х8192, количество detail object до 512.
-- Исправлен контрол выбора цвета (например в секторах).
-- Исправлен баг с созданием дерева каталогов, приводило к вылету если у файла и папки рядом с ним одинаковое имя. Так же добавлен пропуск и предупреждение при ошибке в построении древа каталогов\файлов.
-- Добавлен фокус на Properties после выбора другого объекта во вьюпорте.
-- Увеличена максимальная длина текста в TextView с 20 до 40.
-- Исправлена генерация *_bump#.
-- Ускорена компрессия текстур.
-- Добавлена фозможность растягивать Image Editor.
-- Добавлен горизонтальный скролл в Image Editor.
-- Исправлена не правильная позиция во вью порте при изменении параметра Quality.
-- Исправлен не корректный поиск пути к файлу если в названии папок присутствуют точки (взято из https://github.com/Graff46/XRayEngine).
-- Измененена цветовая палитра редакторов.
-- Исправлен Object List при низких или высоких разрешениях (теперь имеет фиксированый размер и добавлен общий скролл).
-- Прочие мелкие изменения.
+### List of changes [X-RAY - SDK(OMP fix v1)]:
+- Fixed creation of portals on x64.
+- Fixed the ability to rotate objects.
+- Fixed severe lags when interacting with an object after changing something in Properties.
+- Fixed possibility to create $rpoint.
+- The number of Teams for $rpoint has been extended to 32 (for MP projects).
+- Fixed GameType checkboxes.
+- Fixed a crash when trying to name a Waypoint.
+- Fixed situations when an object is not assigned a name (after saving/loading, _name crashed).
+- Added missing options in Properties to Sound source.
+- Added ability to load xrAI log after verify (facilitated search for incorrect nodes).
+- The Focus on Selected button has been added to the Object List - to focus the camera on the selected object in the list.
+- The Duplicate button has been added to the context menu (right-click) - duplicates the selected object.
+- Added fix broken thm (taken from https://github.com/OGSR/OGSR-Engine).
+- Increased maximum texture LOD size to 8192x8192.
+- Increased the maximum Detail texture size to 8192x8192, the number of detail object to 512.
+- Fixed color selection control (eg in sectors).
+- Fixed a bug with the creation of a directory tree, which led to a crash if the file and the folder next to it had the same name. Also added a skip and a warning in case of an error in building the tree of directories/files.
+- Added focus to Properties after selecting another object in the viewport.
+- Increased maximum text length in TextView from 20 to 40.
+- Fixed generation *_bump#.
+- Texture compression has been accelerated.
+- Added the ability to stretch the Image Editor.
+- Added horizontal scroll to Image Editor.
+- Fixed incorrect position in the viewport when changing the Quality parameter.
+- Fixed incorrect search for the path to the file if there are dots in the folder names (taken from https://github.com/Graff46/XRayEngine).
+- The color palette of editors has been changed.
+- Fixed Object List at low or high resolutions (now fixed size and shared scroll added).
+- Other minor changes.
 
 </details>

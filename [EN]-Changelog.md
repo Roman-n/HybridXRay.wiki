@@ -27,66 +27,66 @@ ___
 - [ParticleEditor] Added cleaning effects in props. So that when changing particles, there are no sections of effects from the last selected particles.
 - The interface of all editors has been improved, made more convenient and similar to the original SDK.
 + Improved log.
-    - Некоторый вывод в лог убран под опции "расширенного лога" в настройках.
-    - Поправлены цвета сообщений в логе.
-    - Расширенный лог включён по умолчанию. Так же по дефолту включил флаг анимаций "force 16Bit".
-+ [shaders] Фикс шейдерных багов от LVutner:
-    - Светлая обводка вокруг объектов при освещении.
-    - Косяк с тенями облаков.
-- [ActorEditor]  Drag'N'Drop в 'UIBoneForm', он же 'BonePart'.
-- Фикс загрузки/выгрузки материалов в AE, спасибо за помощь abramcumner'у.
-- Реализация локализации, в редакторах, на 2 языка En/Ru, переключение добавлено на панель меню редакторов.
-- Фикс движка - когда он не мог загрузить текстуру сохранения на r3-r4.
+    - Moved some logging output under "advanced logging" options in settings.
+    - Fixed colors of messages in the log.
+    - Extended logging is enabled by default. I also enabled the animations flag by default "force 16Bit".
++ [shaders] Fix shader bugs from LVutner:
+    - Light stroke around objects when lit.
+    - Problem with cloud shadows.
+- [ActorEditor]  Drag'N'Drop in 'UIBoneForm', he is 'BonePart'.
+- Fix loading / unloading materials in AE, thanks for the help abramcumner.
+- Implementation of localization, in editors, into 2 En/Ru languages, switching added to the editors menu bar.
+- Engine fix - when it could not load save texture on r3-r4.
 + [Splash]:
-    - На Splash сделан прогресс бар и вывод стадий загрузки.
-    - Всем редакторам добавлен Splash при запуске.
+    - Splash has a progress bar and the display of download stages.
+    - Added Splash on startup to all editors.
 + [Image Editor]:
-    - Возможность самостоятельно указывать формат бампа.
-    - Увеличено окно предпросмотра текстуры.
-    - Обновление 'RedImage', Image Editor теперь полностью функционален.(спасибо за обновление RedPanda)
-    - При этом, после обновления RedImage - так же заработал движок на r3-r4.
-    - Исправлено обновление списка свойств при изменении типа текстуры в 'ImageEditor'.[tsmp]
-- Удалены лишние проекты.
-- Форматирование файлов(кода) настроенным .clang-format. Не всё и не везде, и не идеально - но лучше чем было.
-- Переделаны и заменены иконки всех редакторов и движка.
-- Настройка проектов под 'PlatformToolset v141/v142/v143'. Т.е. поддержка VS2017-VS2022, протестировано на VS2019-VS2022.(Подсмотрено в OpenXRay)
-- Исправлена компиляция всех проектов, исправлены почти все варнинги.
+    - The ability to independently specify the bump format.
+    - Increased texture preview window.
+    - 'RedImage' update, Image Editor is now fully functional. (thanks for RedPanda update)
+    - At the same time, after the RedImage update, the engine on r3-r4 also started working.
+    - Fixed update property list when changing texture type in 'ImageEditor'.[tsmp]
+- Removed redundant projects.
+- Formatting files(code) with customized .clang-format. Not everything and not everywhere, and not perfect - but better than it was.
+- The icons of all editors and the engine have been redone and replaced.
+- Setting up projects under 'PlatformToolset v141/v142/v143'. That is, support for VS2017-VS2022, tested on VS2019-VS2022. (Seen in OpenXRay)
+- Fixed compilation of all projects, fixed almost all varnings.
 
 ___
-## Список изменений от других авторов/проектов:
+## List of changes from other authors/projects:
 
-### Список изменений [XrayExportTool(VaIeroK)]:
-- Фикс загрузки рендер буфферов. В идеале их перезагружать после смены типа сглаживания для визуализации.
-- Фикс экспорта ogf без скелета, опциональные нормали.
-- Сохранение скейла для статических объектов.
-+ Автодетект типа сглаживания.
-    - Сглаживание модели автоматически определяется при импорте модели в AE, и автоматически устанавливается флаг сглаживания, который соответствует сглаживанию модели.
-- Переписана пысовская система экспорта статик моделей, снято ограничение на колличество полигонов.
-- Починил кривую пысовскую сортировку мешей.
-- Правки по DM, скейл для DM.
-- Добавил разделение мешей если у меша больше 60000 вертексов, 65535 чаще всего выбивал так как было уже поздно разделять.
-- Многопоточный Batch, работает в 8 раз быстрее чем без многопотока.
-- Stripify для статики.
-- Немного многопотока(tbb).
-- Настройка сообщений в Лог.
-- tbb для статик геометрии.
-- Добавил tbb.
-- Поддержка скейла для ogf без костей, obj.
-- Поддержка ТЧ(SoC) экспорта ogf.
-- Поддержка ТЧ(SoC) сглаживания!
-- Вместо вылета `<!(Pos <= Size) && (Pos >= 0)` - запись в логе.
-- Масштабирование моделей в Actor Editor - BORSCHT SDK.
-- Добавил нужные и вырезал ненужные оптимизации моделей.
-- Поддержка оригинальных нормалей модели от Мортана.
-- Вывел stripify оптимизацию под флаг, по дефолту она не нужна.
+### List of changes [XrayExportTool(VaIeroK)]:
+- Fix loading render buffers. Ideally, they should be reloaded after changing the anti-aliasing type for rendering.
+- Fixed ogf export without skeleton, optional normals.
+- Scale saving for static objects.
++ Autodetect smoothing type.
+    - Model anti-aliasing is automatically detected when the model is imported into AE, and the anti-aliasing flag is automatically set to match the model's anti-aliasing.
+- The GSC static model export system has been rewritten, the limit on the number of polygons has been removed.
+- Fixed the GSC mesh sorting curve.
+- Edits for DM, scale for DM.
+- Added separation of meshes if the mesh has more than 60000 vertices, 65535 most often knocked out because it was already too late to separate.
+- Multithreaded Batch, runs 8 times faster than without multithreading.
+- Stripify for static.
+- A bit of multithreading(tbb).
+- Setting up messages in the Log.
+- tbb for static geometry.
+- Added tbb.
+- Scale support for boneless ogf, obj.
+- Support SoC export ogf.
+- SoC anti-aliasing support!
+- Instead of crash `<!(Pos <= Size) && (Pos >= 0)` - log entry.
+- Model scaling in Actor Editor - BORSCHT SDK.
+- Added the necessary and cut out unnecessary model optimizations.
+- Support for original model normals from Mortan.
+- Brought stripify optimization under the flag, by default it is not needed.
 - HQ Geometry+
 - Optimize surfaces.
-- Экспорт анимаций без сжатия.
-- Вырезана оптимизация skls и оптимизация ключей анимаций.
-- Возможность экспортировать анимации с битым boneparts.
+- Export animations without compression.
+- Cut out skls optimization and animation key optimization.
+- Ability to export animations with broken boneparts.
 
 ___
-### Список изменений [xraySdkEditors(tsmp)]:
+### List of changes [xraySdkEditors(tsmp)]:
 - Переделаны иконки редакторов.
 - Исправлен краш при рендере связи вейпоинтов в одной точке.
 - Исправлено неправильное поведение окна подтверждения.

@@ -14,48 +14,48 @@
 <details>
   <summary>Build Versions Explained</summary>
 
-> The archives are named as follows: `HybridXRay. Release 64-bit.7z`, where
+> The archives are named as follows: `HybridXRay.Release.64-bit.7z`, where
 >
 > The first word is the content, `Release` is the build configuration and `64-bit` is the architecture.
 > ***
-> Есть два типа содержимого:
-> * **HybridXRay – основной архив с СДК и движком(необходимым для `InGame` режима(в дальнейшем и движок будет развиваться)).**
-> * _Symbols – символы с отладочной информацией, необходимы для отладки ошибок._
+> There are two types of content:
+> * **HybridXRay – main archive with SDK and engine(necessary for `InGame` mode (in the future, the engine will be developed)).**
+> * _Symbols – symbols with debug information, needed to debug errors._
 >
-> `Если вы планируете не только пользоваться СДК и движком, но так же и присылать отчёты по ошибкам и багам - `
+> `If you plan not only to use the SDK and the engine, but also to send reports on errors and bugs - `
 >
-> `необходимо скачать так же и 'Symbols',и распаковать в корень установленного 'HybridXRay.Release 64-bit.7z'.`
+> `you need to download 'Symbols' as well, and unpack to the root of the installed 'HybridXRay.Release.64-bit.7z'.`
 >
-> Есть два типа конфигураций:
+> There are two types of configurations:
 >
-> * _Debug – специальная отладочная сборка, предназначенная только для разработчиков СДК и движка._
-> * `Debug распаковывается в корень уже установленной версии 'HybridXRay.Release 64-bit.7z', в архиве Debug версии также есть cmd для запуска отладочной версии.`
-> * **Release – финальная релизная версия.**
+> * _Debug – special debug build intended only for SDK and engine developers._
+> * `Debug is unpacked to the root of the already installed version 'HybridXRay.Release.64-bit.7z', there is also a cmd in the Debug version archive to launch the debug version.`
+> * **Release – final release version.**
 >
-> * **Свежайшая сборка([Latest nightly build](https://github.com/Roman-n/HybridXRay/releases/tag/latest-nightly))** - Это самая свежая сборка, по последнему коммиту в рабочей ветке, но это не означает, что это стабильная версия, это тестовая версия, которая может содержать ошибки. Но может быть полезна, если необходим свежий фикс чего либо, а релиза новой версии в ближайшее время не планируется.
+> * **Latest build([Latest nightly build](https://github.com/Roman-n/HybridXRay/releases/tag/latest-nightly))** - This is the latest build, according to the latest commit in the working branch, but this does not mean that this is a stable version, this is a test version that may contain errors. But it can be useful if you need a fresh fix of something, and the release of a new version is not planned in the near future.
 </details>
 
-## Установка
+## Installation
 
 <details>
-  <summary>Что необходимо:</summary>
+  <summary>What is necessary:</summary>
 
-> 1) Распакованная оригинальная игра 'Зов Припяти'.
-> 2) Исходники объектов/текстур/локаций в формате СДК.
+> 1) Unpacked original game 'Call of Pripyat'.
+> 2) Sources of objects/textures/locations in SDK format.
 </details>
 
-1. Скачать архив `HybridXRay.Release 64-bit.7z`, желаемого релиза. При необходимости скачиваем и `Symbols.Release.64-bit.7z`(того же релиза).
-2. Если требуется тщательная отладка какой либо ошибки - скачиваем так же архив `HybridXRay.Debug.64-bit.7z`.
-3. Распаковываем архив(ы) в любое удобное место(`не рекомендуется устанавливать на системный диск`), называя папку к примеру - `Stalker_SDK_081`.
-    * Крайне не желательно, чтоб в пути установки присутствовали кириллица, пробелы и точки(последнее фиксили, но всё же).
-> После распаковки архива - СДК уже готов к запуску, в архиве имеется необходимый минимум файлов для запуска.
-> Также в архиве есть небольшая тестовая локация, которую уже можно открыть в LE - и полностью скомпилировать.
-> Также добавлены компиляторы от SkyLoader(v1.3a), так как родные пока полностью не функционируют.
-4. И уже в эту папку добавляем папку `gamedata`, из предварительно распакованной оригинальной игры 'Зов Припяти' - ни в коем случае не соглашаемся на замену файлов.
-5. И таким же образом добавляем папку `rawdata` - Исходники объектов/текстур/локаций в формате СДК, из оригинального СДК.
+1. Download archive `HybridXRay.Release.64-bit.7z`, the desired release. If necessary, download the `Symbols.Release.64-bit.7z`(same release).
+2. If careful debugging of any error is required, we also download the archive `HybridXRay.Debug.64-bit.7z`.
+3. Unpack the archive(s) to any convenient location(`it is not recommended to install on the system drive`), naming a folder for example - `Stalker_SDK_081`.
+    * It is highly undesirable that Cyrillic, spaces and periods be present in the installation path(the last one was corrected, but still).
+> After unpacking the archive - SDK is already ready to run, the archive contains the necessary minimum of files to run.
+> There is also a small test location in the archive, which can already be opened in LE - and fully compiled.
+> Compilers from SkyLoader (v1.3a) have also been added, since the native ones are not fully functional yet.
+4. And already in this folder we add the `gamedata` folder, from the previously unpacked original game 'Call of Pripyat' - in NO case do we agree to replace the files.
+5. And in the same way we add the folder `rawdata` - Sources of objects/textures/locations in the SDK format, from the original SDK - in NO case do we agree to replace the files.
 
-### Всё, СДК готов к работе, редакторы и компиляторы запускаются соответствующим cmd файлам.
-   * Если у вас возникает ошибка `OpenAL: Can't create sound device.`, то установите его через `oalinst.exe`, который есть в архиве, по пути - `utils\oalinst.exe`.
+### Everything, SDK is ready to work, editors and compilers are launched by the corresponding cmd files.
+   * If you get the error `OpenAL: Can't create sound device.` then install it via `oalinst.exe`, which is in the archive, along the path - `utils\oalinst.exe`.
 
-[Видео по установке и запуску СДК](здесь будет видео).
-[Видео по полной установке СДК](здесь будет видео).
+[Video on installing and launching the SDK](there will be a video).
+[Video on installing and launching the SDK](there will be a video).

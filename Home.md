@@ -7,4 +7,4 @@
 * [How to download and install SDK](https://github.com/Roman-n/HybridXRay/wiki/[EN]-How-to-install-SDK)
 
 ### Development
-* [Building Visual Studio](https://github.com/OpenXRay/xray-16/wiki/[EN]-Building-Visual-Studio)
+* [Building in Visual Studio](https://github.com/OpenXRay/xray-16/wiki/[EN]-Building-Visual-Studio)

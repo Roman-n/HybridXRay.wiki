@@ -40,7 +40,7 @@
 <details>
   <summary>What is necessary:</summary>
 
-> 1) Unpacked original game 'Call of Pripyat'.
+> 1) Unpacked original game 'Call of Pripyat[1.6.02]'.
 > 2) Sources of objects/textures/locations in SDK format.
 </details>
 
@@ -51,8 +51,8 @@
 > After unpacking the archive - SDK is already ready to run, the archive contains the necessary minimum of files to run.
 > There is also a small test location in the archive, which can already be opened in LE - and fully compiled.
 > Compilers from SkyLoader (v1.3a) have also been added, since the native ones are not fully functional yet.
-4. And already in this folder we add the `gamedata` folder, from the previously unpacked original game 'Call of Pripyat' - in NO case do we agree to replace the files.
-5. And in the same way we add the folder `rawdata` - Sources of objects/textures/locations in the SDK format, from the original SDK - in NO case do we agree to replace the files.
+4. And already in this folder we add the `gamedata` folder, from the previously unpacked original game 'Call of Pripyat[1.6.02]' - in NO case do we agree to replace the files.
+5. And in the same way we add the folder `rawdata` - Sources of objects/textures/locations in the SDK format, from the original SDK 0.7 - in NO case do we agree to replace the files.
 
 ### Everything, SDK is ready to work, editors and compilers are launched by the corresponding cmd files.
    * If you get the error `OpenAL: Can't create sound device.` then install it via `oalinst.exe`, which is in the archive, along the path - `utils\oalinst.exe`.

@@ -57,5 +57,5 @@
 ### Everything, SDK is ready to work, editors and compilers are launched by the corresponding cmd files.
    * If you get the error `OpenAL: Can't create sound device.` then install it via `oalinst.exe`, which is in the archive, along the path - `utils\oalinst.exe`.
 
-[Video on installing and launching the SDK](there will be a video).
+[Video on installing and launching the SDK](https://vk.com/video-219137052_456239017?list=ln-cvwdIqHxLNlEuAJG4v).
 [Video on installing and launching the SDK](there will be a video).

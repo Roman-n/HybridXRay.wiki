@@ -58,4 +58,5 @@
    * Если у вас возникает ошибка `OpenAL: Can't create sound device.`, то установите его через `oalinst.exe`, который есть в архиве, по пути - `utils\oalinst.exe`.
 
 [Видео по установке и запуску СДК](https://vk.com/video-219137052_456239017?list=ln-cvwdIqHxLNlEuAJG4v).
+
 [Видео по полной установке СДК](https://vk.com/video-219137052_456239019?list=ln-1mta8CDaoKH7ECzZNX).

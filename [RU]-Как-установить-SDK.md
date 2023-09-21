@@ -7,7 +7,7 @@
 ### Тестовая версия
 |Свежайшая сборка||
 |---|---|
-|[latest-nightly![download](https://github.com/Roman-n/HybridXRay/blob/Renewal_SDK_dev/utils/image/download.png)](https://github.com/Roman-n/HybridXRay/releases/download/latest-nightly/)|[![Build Project](https://github.com/Roman-n/HybridXRay/actions/workflows/cibuild.yml/badge.svg?branch=Renewal_SDK_dev)](https://github.com/Roman-n/HybridXRay/actions/workflows/cibuild.yml)|
+|[latest-nightly![download](https://github.com/Roman-n/HybridXRay/blob/Renewal_SDK_dev/utils/image/download.png)](https://github.com/Roman-n/HybridXRay/releases/tag/latest-nightly)|[![Build Project](https://github.com/Roman-n/HybridXRay/actions/workflows/cibuild.yml/badge.svg?branch=Renewal_SDK_dev)](https://github.com/Roman-n/HybridXRay/actions/workflows/cibuild.yml)|
 
 ### Все релизы находятся [здесь](https://github.com/Roman-n/HybridXRay/releases).
 
